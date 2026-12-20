@@ -16,10 +16,10 @@ cd ComfyUI/custom_nodes
 ```
 2. Clone the repo
 ```bash
-git clone https://github.com/novmikvis/nofriction-edge-decontaminate
+git clone https://github.com/novmikvis/nonfriction-edge-decontaminate
 ```
 
-You can also use **Install via Git URL** in ComfyUI Manager with the same URL. Restart ComfyUI, then find the node under **nofriction → Decontaminate Edge Colors**.
+You can also use **Install via Git URL** in ComfyUI Manager with the same URL. Restart ComfyUI, then find the node under **nonfriction → Decontaminate Edge Colors**.
 
 ## Usage
 

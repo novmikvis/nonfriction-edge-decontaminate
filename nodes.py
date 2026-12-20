@@ -116,7 +116,7 @@ def core_extend(img, fg, a, strength, core_threshold, core_erode, max_brighten,
     return fg * (1 - w) + target * w
 
 
-class NoFrictionEdgeDecontaminate:
+class NonFrictionEdgeDecontaminate:
     @classmethod
     def INPUT_TYPES(cls):
         return {
@@ -139,7 +139,7 @@ class NoFrictionEdgeDecontaminate:
     RETURN_TYPES = ("IMAGE", "IMAGE", "MASK")
     RETURN_NAMES = ("rgba", "rgb", "alpha")
     FUNCTION = "run"
-    CATEGORY = "nofriction"
+    CATEGORY = "nonfriction"
 
     def run(self, image, method, strength, core_threshold, core_erode, max_brighten, spill_tolerance=0.08,
             transparent_rgb="auto", mask=None, invert_mask=False):
@@ -174,5 +174,5 @@ class NoFrictionEdgeDecontaminate:
         return (rgba, rgb, alpha)
 
 
-NODE_CLASS_MAPPINGS = {"NoFrictionEdgeDecontaminate": NoFrictionEdgeDecontaminate}
-NODE_DISPLAY_NAME_MAPPINGS = {"NoFrictionEdgeDecontaminate": "Decontaminate Edge Colors"}
+NODE_CLASS_MAPPINGS = {"NonFrictionEdgeDecontaminate": NonFrictionEdgeDecontaminate}
+NODE_DISPLAY_NAME_MAPPINGS = {"NonFrictionEdgeDecontaminate": "Decontaminate Edge Colors"}
